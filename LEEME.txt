@@ -1,0 +1,9 @@
+PUBLICAR EN GITHUB PAGES
+1. En github.com crea un repositorio público (p. ej. "aniversario").
+2. "Add file" > "Upload files": arrastra TODO el contenido de esta carpeta (incluida la carpeta fotos). Pulsa "Commit changes".
+3. Settings > Pages > Source: "Deploy from a branch" > rama main, carpeta /(root) > Save.
+4. En unos minutos aparecerá el enlace: https://TU-USUARIO.github.io/aniversario/
+
+PERSONALIZAR
+- Nombres, carta y mensajes: edita datos.js.
+- Canción propia: sube un archivo llamado musica.mp3 junto a index.html.

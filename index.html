@@ -1,0 +1,36 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>36 años juntos</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{--papel:#f3ecdf;--vino:#5e1f2d;--oro:#a8843f;--tinta:#33272a}
+*{box-sizing:border-box}body{margin:0;background:var(--papel);color:var(--tinta);font:1.2rem/1.6 'Cormorant Garamond',Georgia,serif;text-align:center}
+header{background:var(--vino);color:var(--papel);min-height:100vh;display:grid;place-content:center;justify-items:center;padding:24px}
+h1,h2{font-family:Parisienne,cursive;font-weight:400;line-height:1.2;margin:.3em 0}
+h1{font-size:clamp(2.8rem,9vw,5rem)}h2{font-size:2.8rem;color:var(--vino)}
+section{max-width:1000px;margin:auto;padding:48px 16px}
+button{font:600 1.1rem 'Cormorant Garamond',serif;background:var(--oro);color:#fff;border:0;border-radius:40px;padding:12px 28px;cursor:pointer}
+#musica{position:fixed;right:12px;bottom:12px;z-index:5;background:var(--vino);border:1px solid var(--oro)}
+.album{columns:3 240px;column-gap:20px}
+figure{margin:0 0 20px;background:#fff;padding:10px 10px 6px;box-shadow:0 4px 14px #0003;break-inside:avoid}
+img{display:block;width:100%}figure img{cursor:zoom-in}figcaption{padding-top:6px}
+header figure{width:min(82vw,430px);color:var(--tinta);transform:rotate(-2deg)}
+#comparar{position:relative;max-width:460px;margin:auto;aspect-ratio:3/4;overflow:hidden;border:8px solid #fff}
+#comparar img{position:absolute;height:100%;object-fit:cover}#antes{clip-path:inset(0 50% 0 0)}
+input[type=range]{width:min(100%,460px);accent-color:var(--vino)}
+#cuenta{font-size:1.7rem;color:var(--vino)}
+dialog{border:0;padding:0;background:none}dialog img{max-width:94vw;max-height:90vh;width:auto}dialog::backdrop{background:#000d}
+</style></head><body>
+<header><h1 class="nombres"></h1><p>36 años juntos, 22 de diciembre de 1990 a 2026</p>
+<figure><img src="fotos/ramo.jpg" alt="Los novios con el ramo"></figure>
+<button id="abrir">Abrir nuestro álbum</button></header>
+<main id="album"></main>
+<section><h2>Antes y después</h2><p>Desliza para comparar</p>
+<div id="comparar"><img src="fotos/abrazo.jpg" alt="La pareja años después"><img id="antes" src="fotos/ramo.jpg" alt="La pareja el día de la boda"></div>
+<input type="range" value="50" aria-label="Comparar fotos" oninput="antes.style.clipPath=`inset(0 ${100-this.value}% 0 0)`"></section>
+<section><h2>Nuestro tiempo juntos</h2><p id="cuenta"></p></section>
+<section id="dedicatorias"></section>
+<section><h2>Para ustedes</h2><p id="carta"></p><p id="firma"></p><figure><img src="fotos/familia.jpg" alt="La familia en Navidad"></figure></section>
+<button id="musica" hidden>Pausar música</button><dialog id="visor"><img alt="Foto ampliada"></dialog>
+<script src="datos.js"></script><script src="app.js"></script></body></html>
